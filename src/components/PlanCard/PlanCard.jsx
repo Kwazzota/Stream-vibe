@@ -1,3 +1,4 @@
+import pageUrl from '@/utils/pageUrl'
 import './PlanCard.scss'
 import planCard from "@/components/PlanCard/index";
 import Button from "@/components/Button";
@@ -24,12 +25,12 @@ const PlanCard = (props) => {
             <div className="plan-card__actions">
                 <Button
                     label="Start Free Trial"
-                    href="/subscriptions"
+                    href={pageUrl('/subscriptions')}
                     mode="black-08"
                 />
                 <Button
                     label="Choose Plan"
-                    href="/subscriptions"
+                    href={pageUrl('/subscriptions')}
                 />
             </div>
         </div>

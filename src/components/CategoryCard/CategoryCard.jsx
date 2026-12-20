@@ -1,3 +1,4 @@
+import pageUrl from '@/utils/pageUrl'
 import './CategoryCard.scss'
 import {Image} from "minista";
 import Icon from "@/components/Icon";
@@ -11,7 +12,7 @@ const CategoryCard = (props) => {
     } = props
 
     return (
-        <a className="category-card" href="/movies">
+        <a className="category-card" href={pageUrl('/movies')}>
             <div className="category-card__images">
                 {images.map((imgSrc, index) => (
                     <Image

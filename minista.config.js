@@ -12,7 +12,6 @@ export default defineConfig({
       outDir: 'assets/images',
       outName: '[name]',
       remoteName: 'remote',
-      optimize: false,
     },
     svgr: {
       svgrOptions: {},

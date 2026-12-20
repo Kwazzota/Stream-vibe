@@ -6,7 +6,7 @@ const seasonItems = [
             {
                 number: '01',
                 title: "Chapter One : The Vanishing of Will Byers",
-                description: 'On his way from a friend's house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
+                description: 'On his way from a friend’s house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
                 duration: '49 min',
                 video: {
                     src: `${import.meta.env.BASE_URL}videos/video.mp4`,
@@ -26,7 +26,7 @@ const seasonItems = [
             {
                 number: '03',
                 title: "Chapter One : The Vanishing of Will Byers",
-                description: 'On his way from a friend's house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
+                description: 'On his way from a friend’s house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
                 duration: '49 min',
                 video: {
                     src: `${import.meta.env.BASE_URL}videos/video.mp4`,
@@ -36,7 +36,7 @@ const seasonItems = [
             {
                 number: '04',
                 title: "Chapter One : The Vanishing of Will Byers",
-                description: 'On his way from a friend's house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
+                description: 'On his way from a friend’s house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
                 duration: '49 min',
                 video: {
                     src: `${import.meta.env.BASE_URL}videos/video.mp4`,
@@ -46,7 +46,7 @@ const seasonItems = [
             {
                 number: '05',
                 title: "Chapter One : The Vanishing of Will Byers",
-                description: 'On his way from a friend's house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
+                description: 'On his way from a friend’s house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
                 duration: '49 min',
                 video: {
                     src: `${import.meta.env.BASE_URL}videos/video.mp4`,
@@ -56,7 +56,7 @@ const seasonItems = [
             {
                 number: '06',
                 title: "Chapter One : The Vanishing of Will Byers",
-                description: 'On his way from a friend's house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
+                description: 'On his way from a friend’s house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
                 duration: '49 min',
                 video: {
                     src: `${import.meta.env.BASE_URL}videos/video.mp4`,
@@ -66,7 +66,7 @@ const seasonItems = [
             {
                 number: '07',
                 title: "Chapter One : The Vanishing of Will Byers",
-                description: 'On his way from a friend's house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
+                description: 'On his way from a friend’s house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
                 duration: '49 min',
                 video: {
                     src: `${import.meta.env.BASE_URL}videos/video.mp4`,
@@ -76,7 +76,7 @@ const seasonItems = [
             {
                 number: '08',
                 title: "Chapter One : The Vanishing of Will Byers",
-                description: 'On his way from a friend's house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
+                description: 'On his way from a friend’s house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
                 duration: '49 min',
                 video: {
                     src: `${import.meta.env.BASE_URL}videos/video.mp4`,
@@ -86,7 +86,7 @@ const seasonItems = [
             {
                 number: '09',
                 title: "Chapter One : The Vanishing of Will Byers",
-                description: 'On his way from a friend's house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
+                description: 'On his way from a friend’s house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
                 duration: '49 min',
                 video: {
                     src: `${import.meta.env.BASE_URL}videos/video.mp4`,
@@ -102,7 +102,7 @@ const seasonItems = [
             {
                 number: '01',
                 title: "Chapter One : The Vanishing of Will Byers",
-                description: 'On his way from a friend's house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
+                description: 'On his way from a friend’s house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
                 duration: '49 min',
                 video: {
                     src: `${import.meta.env.BASE_URL}videos/video.mp4`,
@@ -122,7 +122,7 @@ const seasonItems = [
             {
                 number: '03',
                 title: "Chapter One : The Vanishing of Will Byers",
-                description: 'On his way from a friends house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
+                description: 'On his way from a friend’s house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
                 duration: '49 min',
                 video: {
                     src: `${import.meta.env.BASE_URL}videos/video.mp4`,
@@ -132,7 +132,7 @@ const seasonItems = [
             {
                 number: '04',
                 title: "Chapter One : The Vanishing of Will Byers",
-                description: 'On his way from a friends house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
+                description: 'On his way from a friend’s house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
                 duration: '49 min',
                 video: {
                     src: `${import.meta.env.BASE_URL}videos/video.mp4`,
@@ -142,7 +142,7 @@ const seasonItems = [
             {
                 number: '05',
                 title: "Chapter One : The Vanishing of Will Byers",
-                description: 'On his way from a friends house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
+                description: 'On his way from a friend’s house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
                 duration: '49 min',
                 video: {
                     src: `${import.meta.env.BASE_URL}videos/video.mp4`,
@@ -158,7 +158,7 @@ const seasonItems = [
             {
                 number: '01',
                 title: "Chapter One : The Vanishing of Will Byers",
-                description: 'On his way from a friends house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
+                description: 'On his way from a friend’s house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
                 duration: '49 min',
                 video: {
                     src: `${import.meta.env.BASE_URL}videos/video.mp4`,
@@ -178,7 +178,7 @@ const seasonItems = [
             {
                 number: '03',
                 title: "Chapter One : The Vanishing of Will Byers",
-                description: 'On his way from a friends house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
+                description: 'On his way from a friend’s house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
                 duration: '49 min',
                 video: {
                     src: `${import.meta.env.BASE_URL}videos/video.mp4`,
@@ -188,7 +188,7 @@ const seasonItems = [
             {
                 number: '04',
                 title: "Chapter One : The Vanishing of Will Byers",
-                description: 'On his way from a friends house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
+                description: 'On his way from a friend’s house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
                 duration: '49 min',
                 video: {
                     src: `${import.meta.env.BASE_URL}videos/video.mp4`,
@@ -198,7 +198,7 @@ const seasonItems = [
             {
                 number: '05',
                 title: "Chapter One : The Vanishing of Will Byers",
-                description: 'On his way from a friends house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
+                description: 'On his way from a friend’s house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
                 duration: '49 min',
                 video: {
                     src: `${import.meta.env.BASE_URL}videos/video.mp4`,
@@ -208,7 +208,7 @@ const seasonItems = [
             {
                 number: '06',
                 title: "Chapter One : The Vanishing of Will Byers",
-                description: 'On his way from a friends house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
+                description: 'On his way from a friend’s house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
                 duration: '49 min',
                 video: {
                     src: `${import.meta.env.BASE_URL}videos/video.mp4`,
@@ -218,7 +218,7 @@ const seasonItems = [
             {
                 number: '07',
                 title: "Chapter One : The Vanishing of Will Byers",
-                description: 'On his way from a friends house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
+                description: 'On his way from a friend’s house, young Will sees something terrifying . Nearby, a sinister secret lurks in the depths of a government lab.',
                 duration: '49 min',
                 video: {
                     src: `${import.meta.env.BASE_URL}videos/video.mp4`,

@@ -1,3 +1,4 @@
+import pageUrl from '@/utils/pageUrl'
 import './Banner.scss'
 import Button from "@/components/Button";
 
@@ -18,7 +19,7 @@ const Banner = () => {
                 <Button
                     className="banner__button"
                     label="Start a Free Trail"
-                    href="/subscriptions"
+                    href={pageUrl('/subscriptions')}
                 />
             </div>
         </section>

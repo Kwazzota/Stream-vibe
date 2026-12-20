@@ -1,3 +1,4 @@
+import pageUrl from '@/utils/pageUrl'
 import './MovieCard.scss'
 import movieCard from "@/components/MovieCard/index";
 import {Image} from "minista";
@@ -13,13 +14,13 @@ const MovieCard = (props) => {
         released,
         rating,
         season,
-        href= '/movie',
+        href = '/movie',
     } = props
 
     return (
         <a
             className="movie-card"
-            href={href}
+            href={pageUrl(href)}
             title={title}
         >
             <h3 className="visually-hidden">{title}</h3>

@@ -1,3 +1,4 @@
+import pageUrl from '@/utils/pageUrl'
 import './Footer.scss'
 import Socials from "@/components/Socials";
 
@@ -5,26 +6,32 @@ const Footer = () => {
   const menuItems = [
     {
       title: 'Home',
+      href: '/',
       links: ['Categories', 'Devices', 'Pricing', 'FAQ'],
     },
     {
       title: 'Movies',
+      href: '/movies',
       links: ['Genres', 'Trending', 'New Release', 'Popular'],
     },
     {
       title: 'Shows',
+      href: '/movies',
       links: ['Genres', 'Trending', 'New Release', 'Popular'],
     },
     {
       title: 'Support',
+      href: '/support',
       links: ['Contact Us'],
     },
     {
       title: 'Subscription',
+      href: '/subscriptions',
       links: ['Plans', 'Features'],
     },
     {
       title: 'Connect With Us',
+      href: '/',
       socialLinks: [
           {
             label: 'Facebook',
@@ -48,14 +55,14 @@ const Footer = () => {
       <footer className="footer">
         <div className="footer__inner container">
           <nav className="footer__menu">
-            {menuItems.map(({title, links, socialLinks}, index) => (
+            {menuItems.map(({title, href, links, socialLinks}, index) => (
                 <div className="footer__menu-column" key={index}>
-                  <a href="/" className="footer__menu-title h6">{title}</a>
+                  <a href={pageUrl(href)} className="footer__menu-title h6">{title}</a>
                   {links?.length > 0 && (
                       <ul className="footer__menu-list">
                         {links.map((link, index) => (
                             <li className="footer__menu-item" key={index}>
-                              <a className="footer__menu-link" href="/">
+                              <a className="footer__menu-link" href={pageUrl(href)}>
                                 {link}
                               </a>
                             </li>
@@ -74,7 +81,7 @@ const Footer = () => {
             </p>
             <div className="footer__extra-links">
               {extraLinks.map((link, index) => (
-                  <a className="footer__extra-link" href="/" key={index}>
+                  <a className="footer__extra-link" href={import.meta.env.BASE_URL} key={index}>
                     {link}
                   </a>
               ))}

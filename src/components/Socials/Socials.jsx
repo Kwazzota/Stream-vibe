@@ -16,7 +16,7 @@ const Socials = (props) => {
                         <Button
                             className="soc1als__link"
                             mode="black-10"
-                            href="/"
+                            href={import.meta.env.BASE_URL}
                             target="_blank"
                             label={label}
                             isLabelHidden
